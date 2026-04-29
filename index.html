@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <div class="form-section">
+      <h2> <img src="./images/image.png"  width="20px">Enter Student Details</h2>
+      
+      <input type="number" id="rollNo" placeholder="Roll Number">
+      <input type="text" id="studentName" placeholder="Student Name">
+      <input type="text" id="className" placeholder="Class">
+      
+      <h3>Enter Marks</h3>
+      <input type="number" id="english" placeholder="English" min="0" max="100">
+      <input type="number" id="math" placeholder="Math" min="0" max="100">
+      <input type="number" id="science" placeholder="Science" min="0" max="100">
+      <input type="number" id="urdu" placeholder="Urdu" min="0" max="100">
+      <input type="number" id="islamiat" placeholder="Islamiat" min="0" max="100">
+      
+      <button onclick="generateResult()">Generate Result Card</button>
+      <button onclick="printCard()" class="print-btn">Print Card</button>
+    </div>
+
+    <div class="result-card" id="resultCard">
+      <div class="card-header">
+        <h1><img src="./images/image.png"  width="40px"><em>Khursheed  Millat Pblic  School</em></h1>
+        <p>Annual Examination Result 2026</p>
+      </div>
+      
+      <div class="student-info">
+        <p><strong>Roll No:</strong> <span id="showRollNo">-</span></p>
+        <p><strong>Name:</strong> <span id="showName">-</span></p>
+        <p><strong>Class:</strong> <span id="showClass">-</span></p>
+      </div>
+
+      <table class="marks-table">
+        <tr>
+          <th>Subject</th>
+          <th>Total Marks</th>
+          <th>Obtained Marks</th>
+          <th>Grade</th>
+        </tr>
+        <tbody id="marksBody"></tbody>
+      </table>
+
+      <div class="summary">
+        <div class="summary-item">
+          <span>Total Marks:</span>
+          <span id="totalMarks">0 / 500</span>
+        </div>
+        <div class="summary-item">
+          <span>Percentage:</span>
+          <span id="percentage">0%</span>
+        </div>
+        <div class="summary-item">
+          <span>Overall Grade:</span>
+          <span id="overallGrade">-</span>
+        </div>
+        <div class="summary-item result-status">
+          <span>Result:</span>
+          <span id="resultStatus">-</span>
+        </div>
+      </div>
+
+      <div class="signature">
+        
+
+
+        <p>
+            <img src="./images/Middel_3_300x_f1d0db7d-ddf5-4c9a-9e6f-1aa37bdf9c84_2572x (1).webp" width="80px"></p>
+<p style="color: blue;">Principal Signature</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="Ap.js"></script>
+    
+</body>
+</html>

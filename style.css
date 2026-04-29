@@ -1,0 +1,211 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 20px;
+}
+
+.form-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  height: fit-content;
+}
+
+.form-section h2 {
+  margin-bottom: 20px;
+  color: #1a73e8;
+}
+
+.form-section h3 {
+  margin: 20px 0 10px;
+  color: #333;
+  font-size: 16px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1a73e8;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #1557b0;
+}
+
+.print-btn {
+  background: #34a853;
+}
+
+.print-btn:hover {
+  background: #2d8e47;
+}
+
+.result-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border: 3px solid #1a73e8;
+  display: none;
+}
+
+.result-card.show {
+  display: block;
+}
+
+.card-header {
+  text-align: center;
+  border-bottom: 3px double #1a73e8;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.card-header h1 {
+  color: #1a73e8;
+  font-size: 28px;
+  margin-bottom: 5px;
+  
+}
+
+.card-header p {
+  color: #666;
+  font-size: 16px;
+}
+
+.student-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 6px;
+}
+
+.student-info p {
+  font-size: 15px;
+}
+
+.marks-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+.marks-table th,
+.marks-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.marks-table th {
+  background: #1a73e8;
+  color: white;
+  font-weight: 600;
+}
+
+.marks-table tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+.summary {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 6px;
+  margin-bottom: 30px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.summary-item span:first-child {
+  font-weight: 600;
+  color: #333;
+}
+
+.result-status {
+  font-size: 20px !important;
+  padding-top: 10px;
+  border-top: 2px solid #ddd;
+}
+
+.pass {
+  color: #34a853;
+  font-weight: bold;
+}
+
+.fail {
+  color: #ea4335;
+  font-weight: bold;
+}
+
+.signature {
+  text-align: right;
+  margin-top: 40px;
+  text-decoration: underline orange;
+}
+
+.signature p {
+  margin: 5px 0;
+  text-decoration:overline orange;
+}
+
+@media print {
+  .form-section {
+    display: none;
+  }
+  .container {
+    grid-template-columns: 1fr;
+  }
+  .result-card {
+    box-shadow: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
